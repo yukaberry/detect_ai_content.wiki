@@ -8,7 +8,10 @@ Each model’s performance was assessed using metrics such as accuracy, precisio
 
 ### Model 1: Multinomial Naive Bayes with TF-IDF
 
-	•	Description: Multinomial Naive Bayes is a probabilistic model often used for text classification tasks. Here, we combined it with TF-IDF (Term Frequency-Inverse Document Frequency) vectorization, a technique that converts text into numerical form by weighting words based on their importance.
+#### Description: Multinomial Naive Bayes is a probabilistic model often used for text classification tasks. 
+Here, we combined it with TF-IDF (Term Frequency-Inverse Document Frequency) vectorization, 
+a technique that converts text into numerical form by weighting words based on their importance.
+
 	•	Metrics:
 	•	Accuracy: 0.95
 	•	Precision: 0.93 (Human), 0.98 (AI)
@@ -21,7 +24,8 @@ Each model’s performance was assessed using metrics such as accuracy, precisio
 
 ### Model 2: Support Vector Machine (SVM) with TF-IDF
 
-	•	Description: SVM is a robust classifier that aims to find the optimal hyperplane to separate classes. It works well for high-dimensional data, such as text transformed with TF-IDF.
+#### Description: SVM is a robust classifier that aims to find the optimal hyperplane to separate classes. It works well for high-dimensional data, such as text transformed with TF-IDF.
+
 	•	Metrics:
 	•	Accuracy: 0.99
 	•	Precision: 0.99 (both classes)
@@ -34,7 +38,8 @@ Each model’s performance was assessed using metrics such as accuracy, precisio
 
 ### Model 3: XGBoost for Gradient Boosting with TF-IDF
 
-	•	Description: XGBoost is an optimized gradient-boosting algorithm that excels at handling large datasets. It builds an ensemble of decision trees, which allows it to capture complex patterns.
+#### Description: XGBoost is an optimized gradient-boosting algorithm that excels at handling large datasets. It builds an ensemble of decision trees, which allows it to capture complex patterns.
+
 	•	Metrics:
 	•	Accuracy: 0.95
 	•	Precision: 0.94 (Human), 0.96 (AI)
@@ -47,7 +52,7 @@ Each model’s performance was assessed using metrics such as accuracy, precisio
 
 ### Model 4: Random Forest with TF-IDF
 
-	•	Description: Random Forest is an ensemble of decision trees that improves classification accuracy by averaging predictions. It’s highly effective at handling various feature types and reducing overfitting.
+#### Description: Random Forest is an ensemble of decision trees that improves classification accuracy by averaging predictions. It’s highly effective at handling various feature types and reducing overfitting.
 	•	Metrics:
 	•	Accuracy: 0.95
 	•	Precision: 0.94 (Human), 0.96 (AI)
