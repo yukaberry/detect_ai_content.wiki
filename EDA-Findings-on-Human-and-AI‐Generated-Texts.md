@@ -1,6 +1,4 @@
 
-# EDA Findings on Human and AI-Generated Texts
-
 ## Objective:
 The primary aim of this analysis was to investigate the differences between human-written and AI-generated text in terms of class distribution, word count, and punctuation count across multiple datasets.
 
