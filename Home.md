@@ -31,3 +31,15 @@ Examining punctuation counts yielded additional insights:
 	•	Human vs AI: Human-generated texts typically exhibit higher punctuation counts, which may suggest more natural language use, including complex sentence structures.
 	•	AI Characteristics: AI-generated texts generally displayed a narrower punctuation range, often clustering around lower counts.
 	•	Notable Observations: The Huggingface Dataset showed a clear distinction, with human text having a broader distribution of punctuation counts compared to AI-generated text.
+
+
+### 4. Links
+df_ai_human: https://www.kaggle.com/datasets/shanegerami/ai-vs-human-text/data
+df_augdata_llm_detectai_train :https://www.kaggle.com/datasets/jdragonxherrera/augmented-data-for-llm-detect-ai-generated-text
+df_huggingface : https://huggingface.co/datasets/dmitva/human_ai_generated_text?row=0
+df_human_vs_llm": df_human_vs_llm : https://www.kaggle.com/datasets/starblasters8/human-vs-llm-text-corpus/data
+df_train_v2_drcat :https://www.kaggle.com/datasets/thedrcat/daigt-v2-train-dataset
+
+
+
+
